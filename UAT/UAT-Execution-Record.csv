@@ -1,0 +1,11 @@
+participant_id,session_date,build_id,browser_profile,T1_attempted,T1_independent,T1_success,T1_seconds,T1_valid_rows_imported,T1_errors_identified,T1_stale_sku_blocked,T1_help_or_failure_reason,T2_attempted,T2_independent,T2_success,T2_skus_in_draft,T2_seconds,draft_id,package_sizes_reviewed,duplicate_check_result,real_transaction_created,issue_ids,evidence_reference,observer_notes
+P01,,,,,,,,,,,,,,,,,,,,,,,
+P02,,,,,,,,,,,,,,,,,,,,,,,
+P03,,,,,,,,,,,,,,,,,,,,,,,
+P04,,,,,,,,,,,,,,,,,,,,,,,
+P05,,,,,,,,,,,,,,,,,,,,,,,
+P06,,,,,,,,,,,,,,,,,,,,,,,
+P07,,,,,,,,,,,,,,,,,,,,,,,
+P08,,,,,,,,,,,,,,,,,,,,,,,
+P09,,,,,,,,,,,,,,,,,,,,,,,
+P10,,,,,,,,,,,,,,,,,,,,,,,
