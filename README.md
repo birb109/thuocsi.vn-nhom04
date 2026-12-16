@@ -1,5 +1,6 @@
 # Buymed (thuocsi.vn)
 
+Source code môn Quản lý dự án công nghệ thông tin (INF509016).
 Giao diện dashboard responsive dựng theo prototype Figma được cung cấp. Dự án dùng HTML, CSS và JavaScript thuần, không cần cài package.
 
 ## Chạy ứng dụng
