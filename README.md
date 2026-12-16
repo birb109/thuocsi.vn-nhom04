@@ -1,4 +1,4 @@
-# Buymed — Dashboard nhà thuốc
+# Buymed (thuocsi.vn)
 
 Giao diện dashboard responsive dựng theo prototype Figma được cung cấp. Dự án dùng HTML, CSS và JavaScript thuần, không cần cài package.
 
