@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#078340" />
+  <title>Buymed — Quản lý nhà thuốc</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" data-page="home" aria-label="Buymed trang chủ"><span class="brand-mark">✚</span><span>buymed</span></a>
+    <nav class="top-links" aria-label="Liên kết"><a href="#about" data-page="about">Về chúng tôi</a><a href="#guide" data-page="guide">Hướng dẫn đặt hàng</a><a href="#news" data-page="news">Tin tức</a></nav>
+    <div class="account-actions" id="accountActions"><button class="btn btn-outline" data-auth="login">Đăng nhập</button></div>
+  </header>
+  <main class="shell">
+    <label class="searchbox"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Tìm kiếm sản phẩm, SKU, nhà cung cấp..." autocomplete="off"/><button id="clearSearch" class="clear-search" aria-label="Xóa tìm kiếm" hidden>×</button></label>
+    <div id="view"></div>
+  </main>
+  <div id="overlay-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
